@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Attendance Calculator</h2>
+<form method="POST">{% csrf_token %}
+<input type="number" name="attended" placeholder="Attended"><br>
+<input type="number" name="total" placeholder="Total"><br>
+<button type="submit">Calculate</button>
+</form>
+{% if percentage %}<h3>{{ percentage }}%</h3>{% endif %}
+</body>
+</html>
